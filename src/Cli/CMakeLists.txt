@@ -4,6 +4,7 @@ add_library(Cli
     Commands/Validate.cpp
     Commands/Inspect.cpp
     Commands/Run.cpp
+    Commands/Summary.cpp
     CommandRegister.cpp
 )
 
