@@ -7,6 +7,7 @@ add_library(Cli
     Commands/Summary.cpp
     Commands/TripsByDay.cpp
     Commands/TripsByHour.cpp
+    Commands/TripsByWeekday.cpp
     CommandRegister.cpp
 )
 

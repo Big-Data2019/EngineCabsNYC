@@ -6,6 +6,7 @@
 #include "Cli/Commands/TripsByDay.hpp"
 #include "Cli/Commands/TripsByHour.hpp"
 #include "Cli/Commands/Run.hpp"
+#include "Cli/Commands/TripsByWeekday.hpp"
 
 CommandRegister::CommandRegister(const Config& config, ProcessorData& data){
     registerCommand<InspectCommand>();
@@ -15,6 +16,7 @@ CommandRegister::CommandRegister(const Config& config, ProcessorData& data){
     registerCommand<SummaryCommand>();
     registerCommand<TripsByDayCommand>();
     registerCommand<TripsByHourCommand>();
+    registerCommand<TripsByWeekdayCommand>();
 }
 
 void CommandRegister::logCommands(CLI::App& app){
