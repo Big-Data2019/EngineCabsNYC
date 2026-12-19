@@ -5,6 +5,7 @@ add_library(Cli
     Commands/Inspect.cpp
     Commands/Run.cpp
     Commands/Summary.cpp
+    Commands/TripsByDay.cpp
     CommandRegister.cpp
 )
 
