@@ -7,7 +7,7 @@
 class SummaryCommand final : public ICommand{
 private:
     std::vector<std::string> paths;
-    void execute();
+    void execute() override;
 
 public:
     void registerCommand(CLI::App& app) override;
