@@ -4,6 +4,7 @@
 #include "Cli/CommandRegister.hpp"
 #include "Cli/Commands/Summary.hpp"
 #include "Cli/Commands/TripsByDay.hpp"
+#include "Cli/Commands/TripsByHour.hpp"
 #include "Cli/Commands/Run.hpp"
 
 CommandRegister::CommandRegister(const Config& config, ProcessorData& data){
@@ -13,6 +14,7 @@ CommandRegister::CommandRegister(const Config& config, ProcessorData& data){
     registerCommand<ValidateCommand>();
     registerCommand<SummaryCommand>();
     registerCommand<TripsByDayCommand>();
+    registerCommand<TripsByHourCommand>();
 }
 
 void CommandRegister::logCommands(CLI::App& app){
